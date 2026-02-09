@@ -270,6 +270,10 @@ const db = await createIndexedDB({
 })
 ```
 
+## Credits
+
+Built by [Ravi Atluri](https://github.com/sonnes) and [Claude Code](https://claude.ai/code).
+
 ## License
 
 MIT
