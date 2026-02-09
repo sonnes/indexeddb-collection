@@ -1,0 +1,65 @@
+{
+  "name": "indexeddb-collection",
+  "version": "0.1.0",
+  "description": "IndexedDB collection for TanStack DB",
+  "author": "Ravi Atluri",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sonnes/indexeddb-collection.git"
+  },
+  "homepage": "https://github.com/sonnes/indexeddb-collection#readme",
+  "keywords": [
+    "indexeddb",
+    "tanstack",
+    "optimistic",
+    "typescript",
+    "offline"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build --watch",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "type": "module",
+  "main": "dist/cjs/index.cjs",
+  "module": "dist/esm/index.js",
+  "types": "dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.cts",
+        "default": "./dist/cjs/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "sideEffects": false,
+  "files": [
+    "dist",
+    "src"
+  ],
+  "dependencies": {
+    "@standard-schema/spec": "^1.1.0"
+  },
+  "peerDependencies": {
+    "@tanstack/db": ">=0.5.0"
+  },
+  "devDependencies": {
+    "@tanstack/db": "^0.5.25",
+    "@tanstack/vite-config": "^0.4.3",
+    "@vitest/coverage-istanbul": "^3.2.4",
+    "fake-indexeddb": "^6.0.0",
+    "jsdom": "^28.0.0",
+    "typescript": "^5.9.2",
+    "vite": "^7.3.0",
+    "vitest": "^3.2.4",
+    "zod": "^3.24.0"
+  }
+}
